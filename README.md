@@ -4,7 +4,7 @@ An SMS spam detection web app. Paste any text message and a trained recurrent ne
 Built with Flask, NumPy and a Keras SimpleRNN. Ready to deploy on Render.
 
 # Application Link
-https://rnnmodel-project.onrender.com/#/detect
+https://rnnmodel-project.onrender.com/
 
 ## Features
 - **Detect SMS:** paste any message and get a Spam / Ham result, confidence gauge, confidence level (High / Medium / Low), the words that influenced the result, and a timestamp.
