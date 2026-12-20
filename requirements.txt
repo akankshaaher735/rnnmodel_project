@@ -1,0 +1,4 @@
+Flask
+gunicorn
+numpy
+h5py
