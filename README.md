@@ -1,4 +1,4 @@
-# SpamShield AI
+SpamShield AI — SMS spam detection using RNN, NLP and Flask.
 
 An SMS spam detection web app. Paste any text message and a trained recurrent neural network (RNN) classifies it as **SPAM** or **HAM** (legitimate), with a confidence score and a short explanation.
 Built with Flask, NumPy and a Keras SimpleRNN. Ready to deploy on Render.
