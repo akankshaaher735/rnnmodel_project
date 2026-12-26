@@ -3,8 +3,8 @@
 An SMS spam detection web app. Paste any text message and a trained recurrent neural network (RNN) classifies it as **SPAM** or **HAM** (legitimate), with a confidence score and a short explanation.
 Built with Flask, NumPy and a Keras SimpleRNN. Ready to deploy on Render.
 
-# Application Link
-https://rnnmodel-project.onrender.com/
+## Live Demo
+[Try SpamShield AI](https://rnnmodel-project.onrender.com/)
 
 ## Features
 - **Detect SMS:** paste any message and get a Spam / Ham result, confidence gauge, confidence level (High / Medium / Low), the words that influenced the result, and a timestamp.
@@ -42,7 +42,7 @@ TensorFlow is **not** required. Both pickles are read with a restricted unpickle
 
 
 ## Model evaluation
-Computed by running the model over the public SMS Spam Collection (5,171 unique messages, threshold 0.5):
+Reported evaluation on the public SMS Spam Collection (5,171 unique messages, threshold 0.5):
 
 | Metric | Value |
 |---|---|
@@ -50,6 +50,8 @@ Computed by running the model over the public SMS Spam Collection (5,171 unique 
 | Precision | 99.04% |
 | Recall | 95.25% |
 | F1-score | 97.11% |
+
+**Evaluation caveat:** The training/test split is not documented in this repository, so these results should not be interpreted as independently verified held-out test performance. The displayed confidence is a model score, not a guarantee that a message is safe.
 
 ## Privacy and limits
 - Each browser gets a random session id (cookie). Its history is private to that session, and records older than 30 days are deleted.
